@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://decide.vibingfun.com/sitemap.xml
